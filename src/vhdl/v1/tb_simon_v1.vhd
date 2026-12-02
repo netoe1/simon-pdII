@@ -3,11 +3,9 @@ use IEEE.STD_LOGIC_1164.ALL;
 use IEEE.NUMERIC_STD.ALL;
 
 entity tb_simon_v1 is
--- Entidade vazia para simulação independente
 end tb_simon_v1;
 
 architecture sim of tb_simon_v1 is
-    -- Sinais locais para conectar o testbench ao componente (DUT)
     signal clk_tb        : std_logic := '0';
     signal rst_tb        : std_logic := '0';
     signal start_tb      : std_logic := '0';
@@ -52,8 +50,7 @@ begin
         clk_tb <= '1'; wait for 10 ns;
     end process;
 
-    -- Processo Sequencial de Aplicação de Estímulos e Verificação
-    stim_proc: process
+    process
     begin
         report "--- INICIANDO TESTE DO SIMON-64/128 (V1 ITERATIVA) ---" severity note;
 
