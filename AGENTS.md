@@ -7,6 +7,7 @@ Estas instruções se aplicam a todos os agentes que trabalhem neste repositóri
 - Antes de alterar o projeto, examine a estrutura e os arquivos relevantes. Não assuma que um item descrito no enunciado já está implementado.
 - Toda feature deve estar documentada nas especificações do sistema em `docs/.specs/`. Antes de implementar, crie ou atualize a especificação pertinente com objetivo, comportamento esperado, interfaces/limites relevantes e critérios de aceite verificáveis.
 - Use `docs/.specs/template-spec.md` como base. Mantenha requisitos atômicos, identificadores estáveis, fontes e rastreabilidade para os testes.
+- Use diagramas Mermaid para documentar fluxos, sequências, estados e interação entre módulos nas specs e em documentação de agentes quando esses processos forem descritos. Os diagramas devem refletir o comportamento atual e identificar claramente partes planejadas ou propostas.
 - Separe comportamento implementado, exigências do enunciado, propostas e pendências. Não invente decisões; registre ambiguidades e evidências conflitantes em aberto.
 - Ao concluir uma feature, atualize as especificações para refletir o comportamento entregue e a validação executada. A feature não está concluída enquanto a documentação correspondente estiver desatualizada.
 
@@ -17,6 +18,21 @@ Estas instruções se aplicam a todos os agentes que trabalhem neste repositóri
 - Se um teste, build, simulação ou verificação falhar, investigue a causa, corrija incrementalmente e repita a verificação afetada. Após corrigir, execute novamente a regressão completa da feature.
 - Continue até resolver os erros. Se houver bloqueio externo ou não for possível validar, não declare sucesso nem apresente o resultado como concluído: informe claramente o erro, o que foi tentado e o que falta.
 - Não esconda falhas, não substitua testes por resultados presumidos e não chame uma verificação de válida sem evidência de execução e aprovação.
+
+### Fluxo de trabalho da feature
+
+```mermaid
+flowchart TD
+    A[Inspecionar contexto e requisitos] --> B[Documentar ou atualizar spec]
+    B --> C[Implementar incrementalmente]
+    C --> D[Testar componentes afetados]
+    D --> E[Executar regressão integrada]
+    E --> F{Validação aprovada?}
+    F -->|Não| G[Investigar e corrigir incrementalmente]
+    G --> D
+    F -->|Sim| H[Atualizar specs e casos de regressão]
+    H --> I[Apresentar resultado validado]
+```
 
 ## Testes de regressão e critério para apresentar código
 

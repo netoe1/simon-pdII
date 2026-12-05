@@ -48,7 +48,7 @@ Use um identificador estável por requisito. Registre fatos observados separadam
 
 | ID | Estado | Requisito / fato | Fonte e justificativa | Critério de verificação |
 |---|---|---|---|---|
-| [RF-001 / RNF-001] | [Confirmado / Proposto / Pendente / Observado] | [Uma obrigação atômica ou fato objetivo] | [`arquivo`: seção/símbolo] | [Estímulo, método e resultado esperado] |
+| [RF-001 / RNF-001 / GAP-001 / PROC-001] | [Confirmado / Proposto / Pendente / Observado] | [Uma obrigação atômica ou fato objetivo] | [`arquivo`: seção/símbolo] | [Estímulo, método e resultado esperado] |
 
 ### 4.1 Regras e limitações
 
@@ -72,6 +72,18 @@ Preencha esta seção quando a especificação tratar de uma interface. Não inf
 | Medida / regra | Valor ou definição | Evidência / método de medição | Status |
 |---|---|---|---|
 | [Ex.: ciclos até conclusão] | [valor, fórmula ou “a determinar”] | [fonte/teste] | [Confirmado / Pendente] |
+
+### 5.3 Fluxos em Mermaid
+
+Quando o documento descrever fluxo, sequência, estados ou interação entre módulos, inclua um diagrama Mermaid cercado por crases e confirme que ele representa o comportamento observado. Identifique explicitamente no diagrama qualquer comportamento futuro ou proposto.
+
+```mermaid
+flowchart TD
+    Inicio([Início]) --> Etapa[Etapa confirmada]
+    Etapa --> Decisao{Condição}
+    Decisao -->|Sim| Fim([Fim])
+    Decisao -->|Não| Etapa
+```
 
 ## 6. Verificação e critérios de aceite
 

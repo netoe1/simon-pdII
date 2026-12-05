@@ -60,12 +60,17 @@ Crie estes arquivos, sem alterar `enunciado.md` nem código-fonte:
    - critérios para distinguir latência de throughput, método de comparação controlada e unidades/métricas de área, memória, registradores, potência, Fmax, ciclos e vazão;
    - identificar resultados existentes como baseline com ferramenta/dispositivo e limitações declaradas nos relatórios;
    - registrar inconsistências entre fontes como pendências.
+6. `docs/.specs/06-processo-entregas-e-avaliacao.md`
+   - documentar fases de trabalho, organização das equipes, entregas parcial/final, critérios e pesos de avaliação e o desafio opcional bit-serial;
+   - diferenciar regras do trabalho acadêmico de funcionalidades implementadas no hardware;
+   - registrar datas e condições que dependam do plano de ensino ou de decisão do professor como pendências.
 
 ### Regras de qualidade
 
-- Não implemente funcionalidades nem modifique arquivos fora dos cinco documentos acima.
+- Não implemente funcionalidades nem modifique arquivos fora dos seis documentos acima.
 - Use `docs/.specs/template-spec.md` como estrutura inicial, adaptando e removendo seções não aplicáveis sem descartar ambiguidades relevantes.
-- Escreva requisitos com identificadores estáveis (`RF-...`, `RNF-...`, `VER-...`) e uma única obrigação por requisito.
+- Use diagramas Mermaid cercados por crases para representar fluxos, estados, sequências e relações entre módulos quando isso ajudar a explicar o sistema, a validação ou as fases do trabalho. Inclua pelo menos um diagrama nos documentos que descrevem processos ou fluxos; os diagramas devem distinguir comportamento existente de comportamento planejado.
+- Use identificadores estáveis: `RF-...` para comportamento funcional implementado, `RNF-...` para restrições não funcionais confirmadas, `VER-...` para verificações, `GAP-...` para itens do enunciado ausentes no sistema e `PROC-...` para regras do processo acadêmico. Não classifique lacunas como funcionalidades implementadas.
 - Cada requisito deve incluir: descrição normativa, justificativa/fonte e critério de verificação objetivo. Use “deve” apenas para obrigação confirmada; marque explicitamente requisitos propostos/pendentes.
 - Inclua rastreabilidade entre requisito, origem (arquivo/seção/símbolo) e teste ou método de verificação. Use caminhos relativos à raiz.
 - Separe fatos observados, requisitos do enunciado, propostas e questões em aberto. Não converta objetivo pedagógico em comportamento do hardware.
@@ -73,6 +78,6 @@ Crie estes arquivos, sem alterar `enunciado.md` nem código-fonte:
 - Para ambiguidades ou conflitos, descreva as evidências de cada lado e formule uma pergunta objetiva para decisão. Não escolha silenciosamente uma interpretação.
 - Use tabelas quando facilitarem revisão e critérios mensuráveis quando a evidência permitir.
 - Não replique o enunciado inteiro nem copie grandes trechos de código. Faça referências concisas às fontes.
-- Antes de encerrar, confira que os cinco arquivos foram criados em `docs/.specs/`, que os IDs são únicos e que cada afirmação normativa tem fonte e verificação ou está claramente marcada como proposta/pendência.
+- Antes de encerrar, confira que os seis arquivos foram criados em `docs/.specs/`, que os IDs são únicos e que cada afirmação normativa tem fonte e verificação ou está claramente marcada como proposta/pendência.
 
 ---
