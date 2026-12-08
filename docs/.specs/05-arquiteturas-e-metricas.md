@@ -28,7 +28,7 @@ flowchart TD
 | Iterativa | Uma rodada executada por ciclo, reutilizando o mesmo hardware. | Implementada para SIMON-64/128 em `src/vhdl/v1/`. |
 | Parcialmente desenrolada | Quatro rodadas por ciclo. | Nenhum RTL correspondente encontrado. |
 | Totalmente desenrolada | Todas as rodadas instanciadas espacialmente, sem registradores separando rodadas. | Nenhum RTL correspondente encontrado. |
-| Pipeline | Rodadas espacialmente instanciadas e registradores entre rodadas para sobrepor blocos. | Nenhum RTL correspondente encontrado. |
+| Pipeline | Rodadas espacialmente instanciadas e registradores entre rodadas para sobrepor blocos. | Implementada em `src/vhdl/v4/` como `simon_top_v4`; usa 44 etapas combinacionais pipelineadas. |
 | Bit-serial/multiciclo | Desafio adicional opcional, sujeito a requisitos técnicos definidos pelo professor. | Nenhum RTL correspondente encontrado. |
 
 O enunciado permite selecionar PRESENT-80 ou SIMON-64/128 por equipe; o repositório implementa apenas SIMON-64/128. A existência de vetores PRESENT não prova uma implementação PRESENT.

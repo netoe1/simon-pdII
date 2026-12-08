@@ -62,6 +62,7 @@ Para uso automatizado, a saída da simulação deve incluir explicitamente `[APR
 | VER-002 | Regenerar vetores SIMON | Gerar cinco resultados e comparar com `src/golden_vectors.txt` | Aprovado; os cinco vetores regenerados coincidem byte a byte com o arquivo versionado. |
 | VER-003 | Reset no top-level VHDL | Após reset, `done=0` e ciphertext zero | Aprovado pelo testbench existente. |
 | VER-004 | Vetor oficial no top-level VHDL | Chave `1B1A1918131211100B0A090803020100`, plaintext `656B696C20646E75`; ciphertext esperado `44C8FC20B9DFA07A` | Aprovado em GHDL; mensagem `[APROVADO] SIMON64_128_OFFICIAL` em 992 ns da simulação. |
+| VER-009 | Aprovado | Pipeline v4 com top-level renomeado | Compilar `simon_round.vhd`, `simon_key_step.vhd`, `simon_top_v4.vhd` e `tb_simon_v4.vhd`; executar reset, cinco vetores e fluxo contínuo | Nenhum erro de compilação; todos os ciphertexts e sinais `done` devem corresponder ao testbench existente | GHDL LLVM 4.1.0 aprovou reset, cinco vetores e os dois blocos contínuos; execução terminou em 5892 ns sem asserts de erro |
 
 ### 3.1 Vetores C conferidos
 

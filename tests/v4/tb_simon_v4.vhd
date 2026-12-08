@@ -16,7 +16,7 @@ architecture sim of tb_simon_v4 is
     signal ciphertext_tb : std_logic_vector(63 downto 0);
     signal done_tb       : std_logic;
 
-    component simon_v4 is
+    component simon_top_v4 is
         port (
             clk        : in  std_logic;
             rst        : in  std_logic;
@@ -31,7 +31,7 @@ architecture sim of tb_simon_v4 is
     end component;
 
 begin
-    dut: simon_v4
+    dut: simon_top_v4
         port map (
             clk        => clk_tb,
             rst        => rst_tb,
