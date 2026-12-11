@@ -17,7 +17,7 @@ PowerPlay Power Analyzer Summary
 PowerPlay Power Analyzer Status,Successful - Mon Dec 07 15:28:34 2026
 Quartus II 64-Bit Version,13.0.0 Build 156 04/24/2013 SJ Web Edition
 Revision Name,simon_v4
-Top-level Entity Name,simon_top_v4
+Top-level Entity Name,simon_v4
 Family,Cyclone III
 Device,EP3C25F324C6
 Power Models,Final
