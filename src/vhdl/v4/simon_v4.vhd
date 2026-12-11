@@ -1,7 +1,7 @@
 library ieee;
 use ieee.std_logic_1164.all;
 
-entity simon_top_v4 is
+entity simon_v4 is
     port (
         clk        : in  std_logic;
         rst        : in  std_logic;
@@ -13,9 +13,9 @@ entity simon_top_v4 is
         ciphertext : out std_logic_vector(63 downto 0);
         done       : out std_logic
     );
-end entity simon_top_v4;
+end entity simon_v4;
 
-architecture structural of simon_top_v4 is
+architecture structural of simon_v4 is
     ----------------------------------------------------------------------------
     component simon_key_step is
         port (
